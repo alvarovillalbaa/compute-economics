@@ -1,5 +1,9 @@
 # compute-economics
 
+<!-- project-family:start -->
+> **Project family:** [AI Research Lab](https://github.com/alvarovillalbaa#ai-research-lab) · **Area:** Compute economics
+<!-- project-family:end -->
+
 Last updated: 2026-11-10
 
 Estimate workload compute and cost from explicit caller-supplied assumptions.
