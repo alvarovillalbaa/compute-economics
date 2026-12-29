@@ -57,9 +57,9 @@ required. The estimator does not schedule, route, allocate resources, enforce
 budgets, or measure actual invoices.
 
 [Specification](docs/specs/README.md) ·
-[Current provenance](docs/sources/extraction-v2.json) ·
+[Current provenance](docs/provenance/extraction-v2.json) ·
 [Correction and source checks](docs/results/2026/11-10/economics-correction-v2.json) ·
-[Original extraction snapshot](docs/sources/extraction.json)
+[Original extraction snapshot](docs/provenance/extraction.json)
 
 The original implementation came from compute-planner 0.1.0. Its first commit
 here preserves the moved bytes; packaging adapted imports, and a separate
@@ -70,3 +70,5 @@ explicit hour measures above. No compatibility alias remains.
 
 No fresh install or wheel build is claimed by the source checks. MIT applies
 to the authored code and documentation; third-party inputs retain their terms.
+
+[References](REFERENCES.md) · [Sources](SOURCES.md) · [Evidence limits](GAPS.md)
